@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>选择历史 · Kindle Bridge</title>
+  <link rel="stylesheet" href="/static/style.css?v=20260725.8">
+</head>
+<body data-page="recents">
+  <header class="app-header">
+    <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-label="打开菜单">☰</button>
+    <strong class="app-title">选择历史</strong>
+    <div class="header-actions">
+      <button id="refresh-recents" class="icon-button" type="button" aria-label="刷新">↻</button>
+      <time class="clock" data-clock>--:--</time>
+    </div>
+  </header>
+
+  <div class="menu-backdrop hidden" data-menu-backdrop></div>
+  <aside class="side-menu hidden" data-side-menu aria-label="主菜单">
+    <div class="side-menu-title">
+      <strong>Kindle ChatGPT Bridge</strong>
+      <button class="icon-button" type="button" data-menu-close aria-label="关闭菜单">×</button>
+    </div>
+    <nav>
+      <a href="/">
+        <strong>●　当前对话（Mac）</strong>
+        <small>跟随 Mac 正在使用的 ChatGPT</small>
+      </a>
+      <a href="/?view=bridge" data-bridge-menu-link aria-disabled="true">
+        <strong>○　继续阅读历史对话</strong>
+        <small>返回 Kindle 上次选择的历史对话</small>
+      </a>
+      <a href="/recents">
+        <strong>▣　选择其他历史对话</strong>
+        <small>打开历史列表并选择另一篇</small>
+      </a>
+      <a href="/settings"><strong>⚙　设置</strong></a>
+    </nav>
+    <button class="menu-refresh" type="button" data-menu-force-sync>
+      <strong data-force-sync-label>↻　强制同步</strong>
+      <small>重新加载 Chrome 并同步历史列表</small>
+    </button>
+  </aside>
+
+  <main>
+    <div class="section-heading">
+      <h1>历史对话</h1>
+      <span id="recent-count"></span>
+    </div>
+    <p id="recents-status" class="status">正在加载…</p>
+    <ol id="recents-list" class="recents-list"></ol>
+    <button id="top" class="wide-action" type="button">↑　返回顶部</button>
+  </main>
+
+  <footer class="bottom-nav">
+    <a href="/recents" aria-current="page"><span class="nav-icon">▤</span>选择历史</a>
+    <a href="/"><span class="nav-icon">○</span>Mac 当前</a>
+    <a href="/settings"><span class="nav-icon">⚙</span>设置</a>
+  </footer>
+
+  <script src="/static/common.js?v=20260725.8"></script>
+  <script src="/static/recents.js?v=20260725.8"></script>
+</body>
+</html>

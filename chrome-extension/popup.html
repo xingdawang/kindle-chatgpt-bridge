@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kindle ChatGPT Bridge</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; width: 280px; margin: 16px; color: #111; }
+    h1 { font-size: 17px; margin: 0 0 12px; }
+    button { width: 100%; padding: 9px; margin: 6px 0; }
+    .ok { color: #176b2c; }
+    .bad { color: #9b1c1c; }
+    #details { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h1>Kindle ChatGPT Bridge</h1>
+  <p id="connection">Checking local service…</p>
+  <p id="details"></p>
+  <button id="select-current">Use this tab as Current</button>
+  <button id="rediscover">Rediscover local service</button>
+  <button id="options">Settings</button>
+  <script src="popup.js"></script>
+</body>
+</html>

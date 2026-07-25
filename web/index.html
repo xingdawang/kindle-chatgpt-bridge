@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kindle ChatGPT Bridge</title>
+  <link rel="stylesheet" href="/static/style.css?v=20260725.8">
+</head>
+<body data-page="current">
+  <header class="app-header">
+    <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-label="打开菜单">☰</button>
+    <strong class="app-title">Kindle Bridge</strong>
+    <div class="header-actions">
+      <button id="page-up" class="page-turn-button" type="button" aria-label="上一页">↑ 上页</button>
+      <button id="page-down" class="page-turn-button" type="button" aria-label="下一页">↓ 下页</button>
+      <time class="clock" data-clock>--:--</time>
+    </div>
+  </header>
+
+  <div class="menu-backdrop hidden" data-menu-backdrop></div>
+  <aside class="side-menu hidden" data-side-menu aria-label="主菜单">
+    <div class="side-menu-title">
+      <strong>Kindle ChatGPT Bridge</strong>
+      <button class="icon-button" type="button" data-menu-close aria-label="关闭菜单">×</button>
+    </div>
+    <nav>
+      <a href="/">
+        <strong>●　当前对话（Mac）</strong>
+        <small>跟随 Mac 正在使用的 ChatGPT</small>
+      </a>
+      <a href="/?view=bridge" data-bridge-menu-link aria-disabled="true">
+        <strong>○　继续阅读历史对话</strong>
+        <small>返回 Kindle 上次选择的历史对话</small>
+      </a>
+      <a href="/recents">
+        <strong>▣　选择其他历史对话</strong>
+        <small>打开历史列表并选择另一篇</small>
+      </a>
+      <a href="/settings"><strong>⚙　设置</strong></a>
+    </nav>
+    <button class="menu-refresh" type="button" data-menu-force-sync>
+      <strong data-force-sync-label>↻　强制同步</strong>
+      <small>重新加载 Chrome 并同步最新内容</small>
+    </button>
+  </aside>
+
+  <main>
+    <section class="conversation-header">
+      <div>
+        <h1 id="conversation-title">等待 ChatGPT</h1>
+        <p id="connection-status" class="status" aria-live="polite">正在连接…</p>
+      </div>
+      <button id="follow-latest" class="follow-toggle" type="button" aria-pressed="true">
+        Follow: ON
+      </button>
+    </section>
+
+    <div id="source-switch" class="source-switch">
+      <a id="current-link" href="/">Mac 当前</a>
+      <a id="bridge-link" href="/?view=bridge">历史阅读</a>
+    </div>
+
+    <section id="messages" class="messages" aria-live="polite"></section>
+    <p id="generation-status" class="generation-status"></p>
+    <button id="new-content" class="new-content hidden" type="button">New content ↓</button>
+
+    <nav class="conversation-actions" aria-label="对话快捷操作">
+      <button id="top" type="button">↑　顶部</button>
+      <button id="latest" type="button">↓　最新</button>
+      <button id="refresh-bottom" type="button">↻　刷新</button>
+    </nav>
+  </main>
+
+  <footer class="bottom-nav">
+    <a href="/recents"><span class="nav-icon">▤</span>选择历史</a>
+    <a href="/" aria-current="page"><span class="nav-icon">●</span>Mac 当前</a>
+    <a href="/settings"><span class="nav-icon">⚙</span>设置</a>
+  </footer>
+
+  <script src="/static/common.js?v=20260725.8"></script>
+  <script src="/static/app.js?v=20260725.8"></script>
+</body>
+</html>

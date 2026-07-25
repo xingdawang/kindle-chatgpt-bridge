@@ -1,0 +1,26 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "preferred_port": 8766,
+    "port_search_span": 50
+  },
+  "sync": {
+    "streaming_poll_ms": 1000,
+    "idle_poll_ms": 7000,
+    "mutation_debounce_ms": 600,
+    "command_claim_timeout_seconds": 45
+  },
+  "chatgpt": {
+    "recent_limit": 25,
+    "max_messages": 250,
+    "use_dedicated_bridge_tab": true
+  },
+  "images": {
+    "max_single_image_mb": 12,
+    "memory_cache_mb": 64
+  },
+  "kindle": {
+    "restore_scroll_position": true,
+    "follow_latest_default": true
+  }
+}

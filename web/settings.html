@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>设置 · Kindle Bridge</title>
+  <link rel="stylesheet" href="/static/style.css?v=20260725.8">
+</head>
+<body data-page="settings">
+  <header class="app-header">
+    <a class="icon-button back-link" href="/" aria-label="返回">←</a>
+    <strong class="app-title">设置</strong>
+    <time class="clock" data-clock>--:--</time>
+  </header>
+
+  <main>
+    <h1 class="settings-title">显示设置</h1>
+    <section class="settings-group">
+      <div class="setting-row setting-choice-row">
+        <span>字体大小</span>
+        <div class="choice-group" data-setting="reader-font-size" data-default="20">
+          <button type="button" data-value="18">小</button>
+          <button type="button" data-value="20">中</button>
+          <button type="button" data-value="23">大</button>
+          <button type="button" data-value="26">特大</button>
+        </div>
+      </div>
+      <div class="setting-row setting-choice-row">
+        <span>行距</span>
+        <div class="choice-group" data-setting="reader-line-height" data-default="1.55">
+          <button type="button" data-value="1.4">紧凑</button>
+          <button type="button" data-value="1.55">标准</button>
+          <button type="button" data-value="1.72">宽松</button>
+        </div>
+      </div>
+      <div class="setting-row setting-choice-row">
+        <span>自动跟随回答</span>
+        <div class="choice-group" data-setting="follow-latest" data-default="on">
+          <button type="button" data-value="on">开启</button>
+          <button type="button" data-value="off">关闭</button>
+        </div>
+      </div>
+    </section>
+
+    <h1 class="settings-title">同步设置</h1>
+    <section class="settings-group">
+      <div class="setting-row setting-choice-row">
+        <span>生成时刷新</span>
+        <div class="choice-group" data-setting="streaming-poll-ms" data-default="1000">
+          <button type="button" data-value="750">0.75 秒</button>
+          <button type="button" data-value="1000">1 秒</button>
+          <button type="button" data-value="1500">1.5 秒</button>
+          <button type="button" data-value="2000">2 秒</button>
+        </div>
+      </div>
+      <div class="setting-row setting-choice-row">
+        <span>空闲时刷新</span>
+        <div class="choice-group" data-setting="idle-poll-ms" data-default="7000">
+          <button type="button" data-value="5000">5 秒</button>
+          <button type="button" data-value="7000">7 秒</button>
+          <button type="button" data-value="10000">10 秒</button>
+          <button type="button" data-value="15000">15 秒</button>
+        </div>
+      </div>
+    </section>
+
+    <p id="settings-status" class="status settings-saved" aria-live="polite">
+      点击选项后自动保存
+    </p>
+
+    <section class="about-box">
+      <h2>关于 Kindle ChatGPT Bridge</h2>
+      <p>图片和对话只缓存在 Mac 内存中。停止本地服务后，缓存会被清空。</p>
+    </section>
+  </main>
+
+  <footer class="bottom-nav">
+    <a href="/recents"><span class="nav-icon">▤</span>选择历史</a>
+    <a href="/"><span class="nav-icon">○</span>Mac 当前</a>
+    <a href="/settings" aria-current="page"><span class="nav-icon">⚙</span>设置</a>
+  </footer>
+
+  <script src="/static/common.js?v=20260725.8"></script>
+  <script src="/static/settings.js?v=20260725.8"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kindle ChatGPT Bridge settings</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 620px; margin: 40px auto; padding: 0 20px; }
+    label { display: block; margin: 16px 0; }
+    input { display: block; width: 180px; padding: 7px; }
+    button { padding: 8px 18px; }
+  </style>
+</head>
+<body>
+  <h1>Kindle ChatGPT Bridge</h1>
+  <p>The extension scans from the preferred port until it finds the local bridge service.</p>
+  <label>Preferred port
+    <input id="port" type="number" min="1024" max="65535" value="8766">
+  </label>
+  <label>Number of following ports to scan
+    <input id="span" type="number" min="0" max="100" value="50">
+  </label>
+  <button id="save">Save</button>
+  <span id="status"></span>
+  <script src="options.js"></script>
+</body>
+</html>
